@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+*.log
+
+# Node
+node_modules/
+dist/
+build/
+
+# Docker volumes (optional)
+postgres_data/
+
+# IDE / OS
+.vscode/
+.DS_Store
